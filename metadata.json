@@ -1,0 +1,6 @@
+{
+  "name": "Foresight Lab",
+  "description": "Interactive predictive analytics workbench for cleaning historical datasets, fitting regression and time-series models, evaluating accuracy, and forecasting future trends.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
